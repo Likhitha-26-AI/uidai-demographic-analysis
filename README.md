@@ -26,7 +26,6 @@ This project answers three core questions:
 | Metric | Value |
 |--------|-------|
 | Total Records Analyzed | 2,071,700 |
-| States / UTs Covered | 65 |
 | Districts Covered | 983 |
 | Pincodes Covered | 19,742 |
 | Total Demographic Updates | 49,295,187 |
